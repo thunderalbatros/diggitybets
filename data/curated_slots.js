@@ -1,6 +1,6 @@
 /**
  * HuntHub Curated Slots Catalog (Auto-Synced with Stake & Multi-Casino Feeds)
- * Total Verified Slots: 16542 | Last Synced: 2026-12-04T07:35:25.652Z
+ * Total Verified Slots: 16542 | Last Synced: 2026-12-04T20:26:49.065Z
  */
 window.HUNTHUB_CURATED_SLOTS = [
 {"id":"gates-of-olympus","name":"Gates of Olympus","provider":"Pragmatic Play","category":"pragmatic","maxWin":"5,000x","image":"https://mediumrare.imgix.net/f38cea26bce753243bbdbc06ffb7a4b46972bc1254e41f3c79ace5fba9e6aae2?w=180&auto=format,compress&q=75","badge":"PRAGMATIC","tier":"1","weight":6.25,"color":"#00e5ff","rtp":96.5,"releasedAt":"2022-01-19","bonusBuy":true},
